@@ -1,0 +1,86 @@
+Folder PATH listing for volume OS
+Volume serial number is A27B-2AC7
+C:.
+|   .gitignore
+|   LICENSE
+|   README.md
+|   requirements.txt
+|   struktur-gta.txt
+|   
++---.claude-plugin
+|       marketplace.json
+|       plugin.json
+|       
++---docs
+|       logo.png
+|       
++---scripts
+|       check.py
+|       common.py
+|       cut.py
+|       facecam.py
+|       live.py
+|       moments.py
+|       payouts.py
+|       questions.py
+|       secrets_map.py
+|       streams.py
+|       translate.py
+|       trends.py
+|       twitch.py
+|       
+\---skills
+    +---campaign-finder
+    |       SKILL.md
+    |       
+    +---cheat-codes
+    |   |   SKILL.md
+    |   |   
+    |   \---references
+    |           cheats.md
+    |           
+    +---clip-cutter
+    |       SKILL.md
+    |       
+    +---hook-writer
+    |       SKILL.md
+    |       
+    +---learning-loop
+    |       SKILL.md
+    |       
+    +---live-mode
+    |       SKILL.md
+    |       
+    +---moment-finder
+    |       SKILL.md
+    |       
+    +---multilang
+    |       SKILL.md
+    |       
+    +---playbook
+    |   |   SKILL.md
+    |   |   
+    |   \---references
+    |           playbook.md
+    |           
+    +---questions-to-posts
+    |       SKILL.md
+    |       
+    +---rule-check
+    |       SKILL.md
+    |       
+    +---secrets-map
+    |       SKILL.md
+    |       
+    +---setup
+    |       SKILL.md
+    |       
+    +---stream-finder
+    |       SKILL.md
+    |       
+    +---trend-radar
+    |       SKILL.md
+    |       
+    \---twitch-reaction
+            SKILL.md
+            
